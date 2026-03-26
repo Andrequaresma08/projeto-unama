@@ -1,0 +1,9 @@
+:root { --verde-unama: #008443; --amarelo-unama: #063f0a; }
+.container-unama { font-family: 'Segoe UI', sans-serif; padding: 20px; color: #333; }
+.header-unama { text-align: center; border-bottom: 4px solid var(--amarelo-unama); padding-bottom: 20px; }
+.busca-container input { padding: 10px; width: 80%; max-width: 400px; border-radius: 20px; border: 1px solid #ccc; margin-top: 15px; }
+.grid-servicos { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; margin-top: 30px; }
+.card-guia { border: 1px solid #eee; padding: 20px; border-radius: 12px; background: #fff; transition: transform 0.2s; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+.card-guia:hover { transform: translateY(-5px); border-color: var(--verde-unama); }
+.card-guia h4 { color: var(--verde-unama); margin-top: 0; }
+.card-guia a { color: var(--verde-unama); font-weight: bold; text-decoration: none; font-size: 0.9em; } 
